@@ -1,0 +1,100 @@
+16:48:51.193 [main] DEBUG tests.LoginTest - Browser got launched
+16:48:53.836 [main] DEBUG tests.LoginTest - Navigated to application URL
+16:48:53.923 [main] DEBUG tests.LoginTest - Clicked on My Account dropdown
+16:48:54.353 [main] DEBUG tests.LoginTest - Clicked on login option
+16:48:54.374 [main] DEBUG tests.LoginTest - Email addressed got entered
+16:48:54.383 [main] DEBUG tests.LoginTest - Password got entered
+16:48:55.990 [main] DEBUG tests.LoginTest - Clicked on Login Button
+16:49:06.067 [main] DEBUG tests.LoginTest - User didn't log in
+16:49:06.068 [main] INFO  tests.LoginTest - Login Test got passed
+16:49:06.328 [main] DEBUG tests.LoginTest - Browser got closed
+16:49:08.693 [main] DEBUG tests.LoginTest - Browser got launched
+16:49:11.297 [main] DEBUG tests.LoginTest - Navigated to application URL
+16:49:11.376 [main] DEBUG tests.LoginTest - Clicked on My Account dropdown
+16:49:11.816 [main] DEBUG tests.LoginTest - Clicked on login option
+16:49:11.835 [main] DEBUG tests.LoginTest - Email addressed got entered
+16:49:11.845 [main] DEBUG tests.LoginTest - Password got entered
+16:49:13.643 [main] DEBUG tests.LoginTest - Clicked on Login Button
+16:49:13.721 [main] DEBUG tests.LoginTest - User got logged in
+16:49:13.722 [main] INFO  tests.LoginTest - Login Test got passed
+16:49:13.985 [main] DEBUG tests.LoginTest - Browser got closed
+19:21:36.618 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got launched
+19:21:39.307 [TestNG-tests-2] DEBUG tests.LoginTest - Navigated to application URL
+19:21:39.386 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on My Account dropdown
+19:21:39.791 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on login option
+19:21:39.810 [TestNG-tests-2] DEBUG tests.LoginTest - Email addressed got entered
+19:21:39.821 [TestNG-tests-2] DEBUG tests.LoginTest - Password got entered
+19:21:41.291 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on Login Button
+19:21:51.300 [TestNG-tests-2] DEBUG tests.LoginTest - User didn't log in
+19:21:51.300 [TestNG-tests-2] INFO  tests.LoginTest - Login Test got passed
+19:21:51.562 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got closed
+19:21:53.839 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got launched
+19:21:56.362 [TestNG-tests-2] DEBUG tests.LoginTest - Navigated to application URL
+19:21:56.446 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on My Account dropdown
+19:21:56.878 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on login option
+19:21:56.895 [TestNG-tests-2] DEBUG tests.LoginTest - Email addressed got entered
+19:21:56.902 [TestNG-tests-2] DEBUG tests.LoginTest - Password got entered
+19:21:58.260 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on Login Button
+19:21:58.342 [TestNG-tests-2] DEBUG tests.LoginTest - User got logged in
+19:21:58.342 [TestNG-tests-2] INFO  tests.LoginTest - Login Test got passed
+19:21:58.609 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got closed
+16:16:03.155 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got launched
+16:16:05.640 [TestNG-tests-2] DEBUG tests.LoginTest - Navigated to application URL
+16:16:05.723 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on My Account dropdown
+16:16:06.161 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on login option
+16:16:06.180 [TestNG-tests-2] DEBUG tests.LoginTest - Email addressed got entered
+16:16:06.187 [TestNG-tests-2] DEBUG tests.LoginTest - Password got entered
+16:16:07.792 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on Login Button
+16:16:17.884 [TestNG-tests-2] DEBUG tests.LoginTest - User didn't log in
+16:16:17.884 [TestNG-tests-2] INFO  tests.LoginTest - Login Test got passed
+16:16:18.152 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got closed
+16:16:20.708 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got launched
+16:16:23.169 [TestNG-tests-2] DEBUG tests.LoginTest - Navigated to application URL
+16:16:23.252 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on My Account dropdown
+16:16:23.679 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on login option
+16:16:23.699 [TestNG-tests-2] DEBUG tests.LoginTest - Email addressed got entered
+16:16:23.709 [TestNG-tests-2] DEBUG tests.LoginTest - Password got entered
+16:16:25.105 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on Login Button
+16:16:25.189 [TestNG-tests-2] DEBUG tests.LoginTest - User got logged in
+16:16:25.189 [TestNG-tests-2] INFO  tests.LoginTest - Login Test got passed
+16:16:25.455 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got closed
+16:17:49.287 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got launched
+16:17:53.479 [TestNG-tests-2] DEBUG tests.LoginTest - Navigated to application URL
+16:17:53.568 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on My Account dropdown
+16:17:55.253 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on login option
+16:17:55.271 [TestNG-tests-2] DEBUG tests.LoginTest - Email addressed got entered
+16:17:55.278 [TestNG-tests-2] DEBUG tests.LoginTest - Password got entered
+16:17:58.072 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on Login Button
+16:18:08.091 [TestNG-tests-2] DEBUG tests.LoginTest - User didn't log in
+16:18:08.092 [TestNG-tests-2] INFO  tests.LoginTest - Login Test got passed
+16:18:08.355 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got closed
+16:18:10.652 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got launched
+16:18:22.630 [TestNG-tests-2] DEBUG tests.LoginTest - Navigated to application URL
+16:18:22.718 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on My Account dropdown
+16:18:23.215 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on login option
+16:18:23.232 [TestNG-tests-2] DEBUG tests.LoginTest - Email addressed got entered
+16:18:23.241 [TestNG-tests-2] DEBUG tests.LoginTest - Password got entered
+16:18:25.075 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on Login Button
+16:18:25.160 [TestNG-tests-2] DEBUG tests.LoginTest - User got logged in
+16:18:25.160 [TestNG-tests-2] INFO  tests.LoginTest - Login Test got passed
+16:18:25.425 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got closed
+16:25:40.155 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got launched
+16:25:42.545 [TestNG-tests-2] DEBUG tests.LoginTest - Navigated to application URL
+16:25:42.641 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on My Account dropdown
+16:25:43.130 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on login option
+16:25:43.146 [TestNG-tests-2] DEBUG tests.LoginTest - Email addressed got entered
+16:25:43.152 [TestNG-tests-2] DEBUG tests.LoginTest - Password got entered
+16:25:44.960 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on Login Button
+16:25:55.016 [TestNG-tests-2] DEBUG tests.LoginTest - User didn't log in
+16:25:55.016 [TestNG-tests-2] INFO  tests.LoginTest - Login Test got passed
+16:25:55.287 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got closed
+16:25:57.589 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got launched
+16:26:00.126 [TestNG-tests-2] DEBUG tests.LoginTest - Navigated to application URL
+16:26:00.216 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on My Account dropdown
+16:26:00.700 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on login option
+16:26:00.715 [TestNG-tests-2] DEBUG tests.LoginTest - Email addressed got entered
+16:26:00.721 [TestNG-tests-2] DEBUG tests.LoginTest - Password got entered
+16:26:02.793 [TestNG-tests-2] DEBUG tests.LoginTest - Clicked on Login Button
+16:26:02.871 [TestNG-tests-2] DEBUG tests.LoginTest - User got logged in
+16:26:02.872 [TestNG-tests-2] INFO  tests.LoginTest - Login Test got passed
+16:26:03.135 [TestNG-tests-2] DEBUG tests.LoginTest - Browser got closed

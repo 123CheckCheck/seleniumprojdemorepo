@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-18T11:16:50 CST" name="Suite" finished-at="2026-07-18T11:17:15 CST" duration-ms="24923">
+    <groups>
+    </groups>
+    <test started-at="2026-07-18T11:16:50 CST" name="Test" finished-at="2026-07-18T11:17:15 CST" duration-ms="24923">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:tests.LoginTest@358c99f5]" started-at="2026-07-18T11:16:50 CST" name="openApplication" finished-at="2026-07-18T11:16:55 CST" duration-ms="4971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="login(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@358c99f5]" started-at="2026-07-18T11:16:55 CST" name="login" data-provider="getLoginData" finished-at="2026-07-18T11:17:07 CST" duration-ms="11994" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[arun.selenium@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Second@123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Failure]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="closure()[pri:0, instance:tests.LoginTest@358c99f5]" started-at="2026-07-18T11:17:07 CST" name="closure" finished-at="2026-07-18T11:17:07 CST" duration-ms="283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closure -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:tests.LoginTest@358c99f5]" started-at="2026-07-18T11:17:07 CST" name="openApplication" finished-at="2026-07-18T11:17:12 CST" duration-ms="4570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="login(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@358c99f5]" started-at="2026-07-18T11:17:12 CST" name="login" data-provider="getLoginData" finished-at="2026-07-18T11:17:14 CST" duration-ms="2824" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[beliafundamental@web-library.net]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test1234]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Successfull]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="closure()[pri:0, instance:tests.LoginTest@358c99f5]" started-at="2026-07-18T11:17:14 CST" name="closure" finished-at="2026-07-18T11:17:15 CST" duration-ms="265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closure -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
